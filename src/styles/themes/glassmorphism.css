@@ -4,9 +4,13 @@
   --color-surface-elevated: rgb(255 255 255 / 0.86);
   --color-text-primary: #172554;
   --color-text-secondary: #334155;
-  --color-primary: #6366f1;
+  --color-primary: #5558cc;
   --color-secondary: #bfdbfe;
   --color-border: rgb(255 255 255 / 0.72);
+  --color-on-primary: #ffffff;
+  --color-danger: #dc2626;
+  --color-on-danger: #ffffff;
+  --color-focus: #3730a3;
   --font-heading: "Trebuchet MS", Arial, sans-serif;
   --font-body: "Trebuchet MS", Arial, sans-serif;
   --radius-sm: 0.5rem;
@@ -14,6 +18,7 @@
   --radius-lg: 1.25rem;
   --shadow-card: 0 12px 32px rgb(30 64 175 / 0.16);
   --theme-backdrop-filter: blur(16px);
+  --theme-backdrop-blur: 16px;
   --theme-surface-opacity: 0.72;
   --theme-surface-elevated-opacity: 0.86;
 }

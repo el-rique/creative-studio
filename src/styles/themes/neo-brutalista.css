@@ -7,6 +7,10 @@
   --color-primary: #ef4444;
   --color-secondary: #fde047;
   --color-border: #171717;
+  --color-on-primary: #171717;
+  --color-danger: #dc2626;
+  --color-on-danger: #ffffff;
+  --color-focus: #171717;
   --font-heading: "Arial Black", Arial, sans-serif;
   --font-body: "Courier New", Courier, monospace;
   --radius-sm: 0.125rem;

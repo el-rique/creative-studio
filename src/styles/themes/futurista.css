@@ -7,6 +7,10 @@
   --color-primary: #22d3ee;
   --color-secondary: #7c3aed;
   --color-border: #3f3f46;
+  --color-on-primary: #09090b;
+  --color-danger: #fb7185;
+  --color-on-danger: #09090b;
+  --color-focus: #22d3ee;
   --font-heading: "Courier New", Courier, monospace;
   --font-body: "Trebuchet MS", Arial, sans-serif;
   --radius-sm: 0.125rem;

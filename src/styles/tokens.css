@@ -29,6 +29,11 @@
   --color-primary: var(--primitive-neutral-900);
   --color-secondary: var(--primitive-neutral-200);
   --color-border: var(--primitive-neutral-300);
+  --color-on-primary: var(--primitive-neutral-0);
+  --color-danger: #b91c1c;
+  --color-on-danger: var(--primitive-neutral-0);
+  --color-focus: var(--color-primary);
+  --button-text-shadow: none;
   --font-heading: var(--primitive-font-system-heading);
   --font-body: var(--primitive-font-system-body);
   --radius-sm: var(--primitive-radius-1);

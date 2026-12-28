@@ -8,6 +8,10 @@
   --color-primary: #27272a;
   --color-secondary: #e4e4e7;
   --color-border: #d4d4d8;
+  --color-on-primary: #ffffff;
+  --color-danger: #b91c1c;
+  --color-on-danger: #ffffff;
+  --color-focus: #27272a;
   --font-heading: Arial, Helvetica, sans-serif;
   --font-body: Arial, Helvetica, sans-serif;
   --radius-sm: 0.25rem;
