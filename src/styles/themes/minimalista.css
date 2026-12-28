@@ -1,0 +1,17 @@
+:root,
+[data-theme="minimalista"] {
+  --color-background: #fafafa;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-text-primary: #18181b;
+  --color-text-secondary: #52525b;
+  --color-primary: #27272a;
+  --color-secondary: #e4e4e7;
+  --color-border: #d4d4d8;
+  --font-heading: Arial, Helvetica, sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.12);
+}

@@ -1,0 +1,19 @@
+[data-theme="glassmorphism"] {
+  --color-background: #dbeafe;
+  --color-surface: rgb(255 255 255 / 0.72);
+  --color-surface-elevated: rgb(255 255 255 / 0.86);
+  --color-text-primary: #172554;
+  --color-text-secondary: #334155;
+  --color-primary: #6366f1;
+  --color-secondary: #bfdbfe;
+  --color-border: rgb(255 255 255 / 0.72);
+  --font-heading: "Trebuchet MS", Arial, sans-serif;
+  --font-body: "Trebuchet MS", Arial, sans-serif;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --shadow-card: 0 12px 32px rgb(30 64 175 / 0.16);
+  --theme-backdrop-filter: blur(16px);
+  --theme-surface-opacity: 0.72;
+  --theme-surface-elevated-opacity: 0.86;
+}

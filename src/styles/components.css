@@ -1,0 +1,9 @@
+:root {
+  /* Component-specific tokens */
+  --component-button-height: 2.5rem;
+  --component-button-padding-inline: var(--primitive-space-4);
+  --component-card-padding: var(--primitive-space-4);
+  --component-input-height: 2.5rem;
+  --component-control-radius: var(--radius-md);
+  --component-control-border: var(--color-border);
+}

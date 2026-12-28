@@ -1,0 +1,38 @@
+:root {
+  /* Primitive color values */
+  --primitive-neutral-0: #ffffff;
+  --primitive-neutral-50: #fafafa;
+  --primitive-neutral-100: #f4f4f5;
+  --primitive-neutral-200: #e4e4e7;
+  --primitive-neutral-300: #d4d4d8;
+  --primitive-neutral-700: #3f3f46;
+  --primitive-neutral-900: #18181b;
+  --primitive-neutral-950: #09090b;
+
+  /* Primitive typography, spacing and shape scales */
+  --primitive-font-system-heading: Arial, Helvetica, sans-serif;
+  --primitive-font-system-body: Arial, Helvetica, sans-serif;
+  --primitive-space-1: 0.25rem;
+  --primitive-space-2: 0.5rem;
+  --primitive-space-3: 0.75rem;
+  --primitive-space-4: 1rem;
+  --primitive-radius-1: 0.25rem;
+  --primitive-radius-2: 0.5rem;
+  --primitive-radius-3: 0.75rem;
+
+  /* Semantic tokens */
+  --color-background: var(--primitive-neutral-50);
+  --color-surface: var(--primitive-neutral-0);
+  --color-surface-elevated: var(--primitive-neutral-0);
+  --color-text-primary: var(--primitive-neutral-950);
+  --color-text-secondary: var(--primitive-neutral-700);
+  --color-primary: var(--primitive-neutral-900);
+  --color-secondary: var(--primitive-neutral-200);
+  --color-border: var(--primitive-neutral-300);
+  --font-heading: var(--primitive-font-system-heading);
+  --font-body: var(--primitive-font-system-body);
+  --radius-sm: var(--primitive-radius-1);
+  --radius-md: var(--primitive-radius-2);
+  --radius-lg: var(--primitive-radius-3);
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.12);
+}
